@@ -16,7 +16,7 @@ I'm interested in programming, software development, and data analysis. I'm cont
 
 ## 📂 Featured Projects
 
-### Minesweeper Game
+### [Minesweeper Game](https://github.com/parnia-alipour-haghighi/Minesweeper-Python)
 A console-based Minesweeper game developed using Python, featuring mine generation, cell revealing, flag placement, and game time tracking.
 
 ### Charlotte Homicide Dataset Analysis
